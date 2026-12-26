@@ -22,6 +22,13 @@ This repository contains the group submissions of Unity Crew for Lab 3 and Lab 4
 | Lab 3 | Domain Name System (DNS) | [Lab03_dns_UnityCrew.pdf](lab3/Lab03_dns_UnityCrew.pdf) |
 | Lab 4 | Web Server with Apache2 | [Lab04_apache_UnityCrew.pdf](lab4/Lab04_apache_UnityCrew.pdf) |
 
+### Previous Submission
+
+Both labs were already submitted by Unity Crew before being added to this repository:
+
+- **Lab 3:** submitted via email as "Lab03 Submission UnityCrew"
+- **Lab 4:** submitted via the Google Form shared in the LINE group
+
 ### Lab 3: Domain Name System
 
 Manual DNS lookups with `dig`, starting from a root server and following each referral to the final answer.
